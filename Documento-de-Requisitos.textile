@@ -1,0 +1,371 @@
+<h2>Lista de Requisitos Funcionais:</h2>
+
+"RF-1: Entrar no Sistema":#rf1
+"RF-2: Cadastrar no Sistema":#rf2
+"RF-3: Cadastrar Projetos":#rf3
+"RF-4: Visualizar Projetos":#rf4
+"RF-5: Visualizar Informações Projeto":#rf5
+"RF-6: Editar Projeto":#rf6
+"RF-7: Excluir Projeto":#rf7
+"RF-8: Vincular Aluno a Projeto":#rf8
+"RF-9: Cadastrar Aluno":#rf9
+"RF-10: Visualizar Pesquisadores":#rf10
+"RF-11: Visualizar Informações Aluno":#rf11
+"RF-12: Editar Aluno":#rf12
+"RF-13: Excluir Aluno":#rf13
+"RF-14: Cadastrar Disciplinas":#rf14
+"RF-15: Visualizar Informações Disciplinas":#rf15
+"RF-16: Editar Disciplina":#rf16
+"RF-17: Excluir Disciplina":#rf17
+"RF-18: Adicionar Aula":#rf18
+"RF-19: Editar Aula":#rf19
+"RF-20: Excluir Aula":#rf20
+"RF-21: Cadastrar Grupos de Pesquisa":#rf21
+"RF-22: Adicionar Participante no Grupo de Pesquisa":#rf22
+"RF-23: Visualizar Grupos de Pesquisa":#rf23
+"RF-24: Visualizar Informações de Grupos de Pesquisa":#rf24
+"RF-25: Editar Grupo de Pesquisa":#rf25
+"RF-26: Excluir Grupo de Pesquisa":#rf26
+"RF-27: Cadastrar Publicações":#rf27
+"RF-28: Visualizar Publicações":#rf28
+"RF-29: Visualizar Informações Publicação":#rf29
+"RF-30: Editar Publicação":#rf30
+"RF-31: Excluir Publicação":#rf31
+"RF-32: Editar Perfil":#rf32
+"RF-33: Sair do Sistema":#rf33
+
+
+<h2>Lista de Requisitos Não-Funcionais:</h2>
+
+"RNF-1: Persistência dos dados":#rnf1
+"RNF-2: Segurança da informação":#rnf2
+"RNF-3: Visualização do site pelo usuário":#rnf3
+"RNF-4: Implementação de novas funcionalidades":#rnf4
+"RNF-5: Confirmações de ações pelo usuário":#rnf5
+
+<h2>Descrição dos Requisitos</h2>
+
+<h3>Requisitos Funcionais</h3>
+
+<h4 id="rf1">RF-1: Entrar no Sistema</h4>
+<b>Descrição:</b> Eu, como usuário, desejo poder entrar no sistema para gerenciar minhas atividades acadêmicas. 
+<b>Regras de Negócio:</b> 
+* Para entrar no sistema, o usuário deverá autenticar seu e-mail e senha.
+
+<h4 id="rf2">RF-2: Cadastrar no Sistema</h4>
+<b>Descrição:</b> Eu, como usuário, desejo me cadastrar no sistema para poder usufruir de suas funcionalidades. 
+<b>Regras de Negócio:</b> 
+* O usuário deverá colocar as seguintes informações para poder se cadastrar no sistema (obrigatoriamente):
+   - Nome;
+   - Sobrenome;
+   - CPF;
+   - RG;
+   - Telefone;
+   - E-mail;
+   - Senha;
+   - Descrição (destinada a carreira).
+
+<h4 id="rf3">RF-3: Cadastrar Projetos</h4>
+<b>Descrição:</b> Eu, como usuário, desejo cadastrar meus projetos no sistema.
+<b>Regras de Negócio:</b>
+* Para cadastrar um novo projeto, o usuário deverá adicionar as seguintes informações:
+   - Nome do projeto;
+   - Data de início;
+   - Data de fim;
+   - Área de Conhecimento;
+   - Descrição.
+* O código referente ao projeto será gerado automaticamente em seu cadastro.
+
+<h4 id="rf4">RF-4: Visualizar Projetos</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar todos os projetos cadastrados no sistema.
+</b>Regras de Negócio:</b> 
+* O usuário poderá pesquisar pelo nome do projeto desejado.
+* As categorias para pesquisa de projetos serão:
+   - Todos (os projetos);
+   - Em andamento;
+   - Finalizado;
+   - Não submetido;
+   - Não vinculado.
+
+<h4 id="rf5">RF-5: Visualizar Informações Projeto</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar informações de um projeto específico. 
+<b>Regras de Neǵocio:</b> 
+* O usuário poderá visualizar:
+   - Nome do projeto;
+   - Data de início;
+   - Data de fim;
+   - Área de Conhecimento;
+   - Descrição;
+   - Pesquisadores vinculados ao projeto;
+   - Professor responsável pelo projeto.
+
+<h4 id="rf6">RF-6: Editar Projeto</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar meu projeto quando julgar necessário.
+<b>Regras de Negócio:</b> 
+* As seguintes informações poderão ser editadas depois do cadastro do projeto: (?)
+   - Nome do projeto;
+   - Data de início;
+   - Data de fim;
+   - Área de Conhecimento;
+   - Descrição;
+   - Pesquisadores vinculados ao projeto.
+* O projeto só poderá ser editado pelo usuário que o criou. 
+
+<h4 id="rf7">RF-7: Excluir Projeto</h4>
+<b>Descrição:</b> Eu, como usuário, desejo excluir meu projeto quando julgar necessário.
+<b>Regras de Negócio:</b>
+* O projeto só poderá ser excluído pelo usuário que o criou.
+
+<h4 id="rf8">RF-8: Vincular Aluno a Projeto</h4>
+<b>Descrição:</b> Eu, como usuário, desejo vincular um aluno ao meu projeto.
+<b>Regras de Negócio:</b> 
+* Para que o aluno possa ser vinculado, ele deve estar previamente cadastrado no sistema. 
+* No momento da vinculação também será necessário informar qual a categoria do aluno no projeto, que pode ser:
+   - Iniciação Científica;
+   - Mestrado;
+   - Doutorado;
+   - Pós-doutorado.
+* O aluno será vinculado através do seu CPF.
+* Somente será possível vincular um aluno, se o usuário for o criador do projeto.
+
+<h4 id="rf9">RF-9: Cadastrar Aluno</h4>
+<b>Descrição:</b> Eu, como usuário, desejo cadastrar os alunos participantes de meus projetos e grupos de pesquisa.
+<b>Regras de Negócio:</b>
+* Para o cadastro do pesquisador, deverão ser adicionadas as seguintes informações:
+   - Nome do pesquisador;
+   - CPF;
+   - RG;
+   - E-mail;
+   - Curso.
+* A vinculação do pesquisador a um projeto será realizado em uma funcionalidade separada para uma maior comodidade do usuário.
+
+<h4 id="rf10">RF-10: Visualizar Pesquisadores</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar todos os pesquisadores disponíveis no sistema.
+<b>Regras de Negócio:</b>
+* O usuário poderá pesquisar pesquisadores pelo nome nas seguintes categorias:
+   - Todos;
+   - Iniciação Científica;
+   - Mestrado;
+   - Doutorado;
+   - Pós-doutorado.
+* Para visualizar algum pesquisador em particular, o usuário deverá selecionar o mesmo.
+* Serão visualizados alunos e demais professores cadastrados no sistema.
+
+<h4 id="rf11">RF-11: Visualizar Informações Aluno</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar informações de um aluno já cadastrado no sistema.
+<b>Regras de Negócio:</b>
+* O usuário poderá visualizar as seguintes informações do pesquisador:
+   - Nome;
+   - CPF;
+   - RG;
+   - E-mail;
+   - Curso;
+   - Projetos já realizados;
+   - Projetos vinculados a ele atualmente. 
+
+<h4 id="rf12">RF-12: Editar Aluno</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar um aluno cadastrado no sistema.
+<b>Regras de Negócio:</b>
+* As seguintes informações poderão ser editadas:
+   - Nome;
+   - CPF;
+   - RG;
+   - E-mail;
+   - Curso.
+* Só poderá ser feita a edição do aluno, se o usuário for quem o cadastrou. 
+
+<h4 id="rf13">RF-13: Excluir Aluno</h4>
+<b>Descrição:</b> Eu, como usuário, desejo excluir um aluno do sistema.
+<b>Regras de Negócio:</b> 
+* O aluno só poderá ser excluído pelo usuário que fez seu cadastro no sistema.
+
+<h4 id="rf14">RF-14: Cadastrar Disciplinas</h4>
+<b>Descrição:</b> Eu, como usuário, desejo cadastrar minhas disciplinas no sistema para poder gerenciá-las.
+<b>Regras de Negócio:</b> 
+* Para cadastrar uma disciplina o usuário deverá adicionar as seguintes informações:
+   - Nome;
+   - Código (disponibilizado pela própria faculdade);
+   - Classificação (Graduação ou Pós-graduação);
+   - Descrição.
+
+<h4 id="rf15">RF-15: Visualizar Informações Disciplinas</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar as disciplinas por mim criadas. 
+<b>Regras de Negócio:</b>
+* Para cada disciplina será mostrado:
+   - Descrição da disciplina;
+   - Aulas cadastradas.
+* O usuário somente poderá visualizar as disciplinas por ele cadastradas. 
+
+<h4 id="rf16">RF-16: Editar Disciplina</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar minhas disciplinas quando necessário.
+<b>Regras de Negócio:</b>
+* O usuário poderá editar o nome, código e descrição da disciplina.
+* O usuário não pode editar o código da disciplina se já existir uma disciplina com o mesmo código cadastrado. 
+* Só poderá editar a disciplina o usuário que a criou.
+
+<h4 id="rf17">RF-17: Excluir Disciplina</h4>
+<b>Descrição:</b> Eu, como usuário desejo excluir minhas disciplinas quando necessário.
+<b>Regras de Negócio:</b>
+* O usuário só poderá excluir a disciplina se ele for o seu criador. 
+* Quando uma disciplina é excluída, todos os arquivos adicionados também são excluídos. 
+
+<h4 id="rf18">RF-18: Adicionar Aula</h4>
+<b>Descrição:</b> Eu, como usuário, desejo adicionar minhas aulas na disciplina para auxiliar meu gerenciamento da mesma. 
+<b>Regras de Negócio:</b>
+* Para adicionar uma aula, o usuário deverá cadastrar as seguintes informações:
+   - Nome;
+   - Descrição;
+   - Arquivo destinado a aula.
+* Somente o criador da disciplina poderá adicionar aula na disciplina. 
+* Poderá ser adicionado mais de um arquivo por aula.
+
+<h4 id="rf19">RF-19: Editar Aula</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar minhas aulas quando necessário.
+<b>Regras de Negócio:</b>
+* O usuário poderá editar:
+   - Nome;
+   - Descrição;
+   - Arquivos destinados a aula.
+* Somente o criador da aula poderá edita-lá. 
+
+<h4 id="rf20">RF-20: Excluir Aula</h4>
+<b>Descrição:</b> Eu, como usuário, desejo excluir minhas aulas quando necessário.
+<b>Regras de Negócio:</b>
+* Somente o usuário criador da aula poderá excluí-la. 
+
+<h4 id="rf21">RF-21: Cadastrar Grupos de Pesquisa</h4>
+<b>Descrição:</b> Eu, como usuário, desejo cadastrar meus grupos de pesquisa no sistema.
+<b>Regras de Negócio:</b>
+* Para cadastrar um grupo de pesquisa, será necessário os seguintes dados:
+   - Nome;
+   - Descrição;
+   - Área de Conhecimento.
+   - Os integrantes do grupo de pesquisa serão adicionados posteriormente.
+
+<h4 id="rf22">RF-22: Adicionar Participante no Grupo de Pesquisa</h4>
+<b>Descrição:</b> Eu, como usuário, desejo adicionar pesquisadores como participantes do meu grupo de pesquisa. 
+<b>Regras de Negócio:</b>
+* Participantes serão adicionados através do CPF.
+* Somente o usuário que cadastrou o grupo de pesquisa pode adicionar participantes no grupo. 
+
+<h4 id="rf23">RF-23: Visualizar Grupos de Pesquisa</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar todos os grupos de pesquisa disponíveis no sistema.
+<b>Regras de Negócio:</b>
+* Para cada grupo de pesquisa aparecerá:
+   - Nome;
+   - Área de Conhecimento.
+* Para mais informações, o usuário deverá acessar o grupo de pesquisa específico.
+
+<h4 id="rf24">RF-24: Visualizar Informações de Grupos de Pesquisa</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar informações de um grupo de pesquisa específico. 
+<b>Regras de Negócio:</b>
+* Aparecerá as seguintes informações do grupo de pesquisa:
+   - Nome;
+   - Descrição;
+   - Área de Conhecimento;
+   - Participantes do grupo.
+
+
+<h4 id="rf25">RF-25: Editar Grupo de Pesquisa</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar meu grupo de pesquisa quando necessário. 
+<b>Regras de Negócio:</b>
+* As seguintes informações estarão disponíveis para edição:
+   - Nome;
+   - Descrição;
+   - Área de conhecimento.
+* Somente o criador do grupo de pesquisa pode editar suas informações.
+
+<h4 id="rf26">RF-26: Excluir Grupo de Pesquisa</h4>
+<b>Descrição:</b> Eu, como usuário, desejo excluir meu grupo de pesquisa quando necessário.
+<b>Regras de Negócio:</b>
+* Somente o criador do grupo de pesquisa pode excluí-lo. 
+
+<h4 id="rf27">RF-27: Cadastrar Publicações</h4>
+<b>Descrição:</b> Eu, como usuário, desejo cadastrar minhas publicações no sistema.
+<b>Regras de Negócio:</b>
+* Os seguintes dados serão necessários para o cadastro da publicação:
+   - Nome;
+   - Categoria (Conferência, Resumo Periódico);
+   - Área de Conhecimento;
+   - Descrição;
+   - Arquivo da publicação. 
+
+<h4 id="rf28">RF-28: Visualizar Publicações</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar as publicações disponíveis no sistema.
+<b>Regras de Negócio:</b>
+* As informações da publicação que aparecerão para o usuário serão:
+   - Nome;
+   - Área de Conhecimento;
+   - Categoria;
+   - Autor.
+* Para mais informações da publicação, o usuário deverá acessá-la. 
+
+<h4 id="rf29">RF-29: Visualizar Informações Publicação</h4>
+<b>Descrição:</b> Eu, como usuário, desejo visualizar informações de uma publicação específica.
+<b>Regras de Negócio:</b>
+* As seguintes informações aparecerão para o usuário sobre a publicação:
+   - Nome;
+   - Descrição;
+   - Categoria;
+   - Área de Conhecimento;
+   - Autor;
+   - Arquivo da Publicação.
+
+<h4 id="rf30">RF-30: Editar Publicação</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar minha publicação quando necessário.
+<b>Regras de Negócio:</b>
+* As seguintes informações da publicação poderão ser editadas:
+   - Nome;
+   - Descrição;
+   - Categoria;
+   - Área de Conhecimento;
+   - Arquivo da Publicação.
+* Somente o usuário que cadastrou a publicação pode editá-la. 
+
+<h4 id="rf31">RF-31: Excluir Publicação</h4>
+<b>Descrição:</b> Eu, como usuário, desejo excluir minha publicação quando necessário.
+<b>Regras de Negócio:</b>
+* Somente o usuário que cadastrou a publicação pode excluí-la. 
+
+<h4 id="rf32">RF-32: Editar Perfil</h4>
+<b>Descrição:</b> Eu, como usuário, desejo editar meus dados cadastrais.
+<b>Regras de Negócio:</b>
+* As seguintes informações poderão ser editadas:
+   - Nome;
+   - Sobrenome;
+   - CPF;
+   - RG;
+   - Telefone;
+   - E-mail;
+   - Senha;
+   - Descrição (destinada a carreira).
+
+<h4 id="rf33">RF-33: Sair do Sistema</h4>
+<b>Descrição:</b> Eu, como usuário, desejo sair da minha conta no sistema. 
+
+<h3>Requisitos Não-Funcionais<h3>
+
+<h4 id="rnf1">RNF-1: Persistência dos dados</h4>
+<b>Descrição:</b> Eu, como usuário, desejo que os dados cadastrados no sistema continuem disponíveis após o encerramento do mesmo. Todos os dados cadastrados e necessários para o funcionamento do sistema devem ser armazenados no banco de dados.
+<b>Regras de Negócio:</b>
+* A cada interação do usuário com o sistema, será feita uma conexão com o Banco de Dados para cada ação que necessitar de armazenamento de dados.
+
+<h4 id="rnf2">RNF-2: Segurança da informação</h4>
+<b>Descrição:</b> Eu, como usuário, desejo que minha senha seja armazenada de forma segura na base de dados, de forma a não permitir o acesso a minha conta por pessoas não autorizadas.
+
+<h4 id="rnf3">RNF-3: Visualização do site pelo usuário</h4>
+<b>Descrição:</b> Eu, como usuário, desejo que a interface seja amigável, sendo possível sua utilização em computadores, celulares e tablets.
+<b>Regras de Negócio:</b>
+* A interface será responsiva para a melhor experiência do usuário, levando em 	consideração os diferentes dispositivos que podem ser utilizados por ele.
+* Site será feito para utilização nos navegadores mais novos.
+
+<h4 id="rnf4">RNF-4: Implementação de novas funcionalidades</h4>
+<b>Descrição:</b> Eu, como usuário, desejo que se possa adicionar novas funcionalidades ao software quando necessário.
+<b>Regras de Negócio:</b>
+* O código da aplicação se apresentará bem organizado e claro para futuras modificações e implementações de funcionalidades.
+* O código terá	comentários para facilitar no entendimento das funcionalidades por outros desenvolvedores. 
+
+<h4 id="rnf5">RNF-5: Confirmações de ações pelo usuário</h4>
+<b>Descrição:</b> eu, como usuário, desejo que o sistema me auxilie com prevenção de erros em minhas ações.
+<b>Regras de Negócio:</b>
+* Cada ação feita pelo usuário terá uma confirmação antes de ser executada, para que o usuário possa analisar se é realmente de seu desejo a realização daquela ação.
